@@ -1,5 +1,5 @@
 #Arduino
-O [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre lançada em 2005. O projeto Arduino nasceu no Ivrea Interaction Design Institute como uma ferramenta fácil para prototipagem rápida, destinado a estudantes sem conhecimento aprofundado em eletrônica e programação.A plataforma Arduino possue uma IDE() para a programação e para gravar códigos na placa. A IDE possui suporte para Linux, Mac e Windows.
+O [Arduino](https://www.arduino.cc/) é uma plataforma de prototipagem eletrônica de hardware livre lançada em 2005. O projeto Arduino nasceu no Ivrea Interaction Design Institute como uma ferramenta fácil para prototipagem rápida, destinado a estudantes sem conhecimento aprofundado em eletrônica e programação.A plataforma Arduino possue um ambiente integrado de desenvolvimento (IDE) para a programação e para gravar códigos na placa. A IDE possui suporte para Linux, Mac e Windows.
 
 As placas consistem em pinos analógicos e digitais juntamente com uma porta USB para entrada e saída de dados e podem ser combinados com diversas placas de expansão (_shields_) para aumentar suas funcionalidades. A plataforma aberta permite que os componentes do Arduino possam ser comprados em separado para sua montagem, conforme sua especifícação. 
 
