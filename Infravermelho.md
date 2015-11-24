@@ -1,3 +1,4 @@
+#Infravermelho
 Existem sensores de infravermelho ativos e passivos. Um sensor de infravermelho ativo é composto por um emissor de luz infravermelha e um receptor, que reage a essa luz. Por sua vez, um sensor de infravermelho passivo não emite luz infravermelha, mas apenas capta esse tipo de luz no ambiente. 
 
 Os sensores de presença que acendem as luzes na área comum dos condomínios são bons exemplos de sensores de infravermelho passivos, eles identificam a presença das pessoas pela radiação infravermelha decorrente do calor que seus corpos emitem.
