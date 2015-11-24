@@ -7,8 +7,7 @@ Outro conceito importante é o de sensores/atuadores. Um sensor transforma uma g
 
 [Node.js](https://nodejs.org/) é uma plataforma que torna fácil a escrita em C/C++ do lado do servidor, através de wrapping em JavaScript. Talvez a característica mais importante do Node.js seja a I/O Assíncrona, a qual consiste em realizar mais de uma requisição ao mesmo tempo, sendo tais requisições não bloqueantes, ou seja, ao realizar uma requisição a resposta não precisa ser recebida para que novas requisições possam ser realizadas.
 
-#Objetivo
-O objetivo deste trabalho é desenvolver um sistema para monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais como umidade, temperatura, luminosidade e obstruções ocasionais nas placas solares. Para que esses objetivos sejam realizados, as seguintes metas devem ser cumpridas.
+
 
 ##Metas
 1. Criar dispositivo para monitoramento de estação solar que contenha sensores de umidade, temperatura, luminosidade e movimento.
