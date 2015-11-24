@@ -5,15 +5,13 @@ Um microcontrolador portanto, é um conjunto de componentes físicos, contendo m
 
 Outro conceito importante é o de sensores/atuadores. Um sensor transforma uma grandeza física, como por exemplo a umidade, em um sinal elétrico. Enquanto que um atuador faz o caminho inverso, transformando um sinal elétrico em uma grandeza física, como o movimento ou calor, por exemplo.
 
-[Node.js](https://nodejs.org/) é uma plataforma que torna fácil a escrita em C/C++ do lado do servidor, através de wrapping em JavaScript. Talvez a característica mais importante do Node.js seja a I/O Assíncrona, a qual consiste em realizar mais de uma requisição ao mesmo tempo, sendo tais requisições não bloqueantes, ou seja, ao realizar uma requisição a resposta não precisa ser recebida para que novas requisições possam ser realizadas.
-
-
+Pimatic é um framework de automação residencial que é executado em Node.js. Ele fornece uma plataforma extensível comum para controle de casa e tarefas de automação.
 
 ##Metas
-1. Criar dispositivo para monitoramento de estação solar que contenha sensores de umidade, temperatura, luminosidade e movimento.
-2. Criar dispositivo que permita a retransmissão de dados coletados por estações solares próximas.
-3. Criar dispositivo que colete dados transmitidos por estações solares próximas e que transmita os dados para um servidor.
-4. Criar aplicação IoT para monitorar remotamente a produção de energia de estações solares dispersas geograficamente.
+1. Criar um dispositivo para identificação de usuário, para tal utilizamos um sensor de identificação.
+2. Criar um dispositivo que dado a identificação feita no passo anterior transmita para o ar condicionado o comando de ligar na temperatura desejada pelo usuário.
+3. Criar dispositivo que permita a retransmissão de dados coletados.
+4. Criar dispositivo que colete dados transmitidos pelos dispositivos e que transmita os dados para um servidor.
 
 #Organização
 Este trabalho está organizado da seguinte forma, na proxima seção tem-se os métodos utilizados para desenvolver este trabalho, contendo o modelo conceitual, modelo instrucional e outros modelos, além de descrever os hardwares e softwares necessários para implantação deste trabalho. Em seguida tem-se os resultados deste trabalho, seguido pelas conclusões.
