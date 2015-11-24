@@ -18,15 +18,17 @@ Outro conceito importante é o de sensores/atuadores. Um sensor transforma uma g
 #Organização
 Este trabalho está organizado da seguinte forma, na proxima seção tem-se os métodos utilizados para desenvolver este trabalho, contendo o modelo conceitual, modelo instrucional e outros modelos, além de descrever os hardwares e softwares necessários para implantação deste trabalho. Em seguida tem-se os resultados deste trabalho, seguido pelas conclusões.
 
+#Objetivo
+O objetivo deste trabalho é desenvolver um sistema de identificação de usuários (professores) e ativação automática do ar-condicionado.
+
 ##Métodos
-Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. A priori, características do projeto, tais como o modelo conceitual, o modelo instrucional e os dispositivos (Hardware e Software) são apresentados. Em seguida, detalhes da montagem, tanto do hardware, como do software são abordados. A forma de implantar estes ao sistema é discorrido na seção conseguinte, e por fim, o planejamento do IoT com o Nimbits é realizado e discorrido na última seção.
+Nesta seção o método utilizado no desenvolvimento deste trabalho é descrita da seguinte maneira. A priori, características do projeto, tais como o modelo conceitual, o modelo instrucional e os dispositivos (Hardware e Software) são apresentados. Em seguida, detalhes da montagem, tanto do hardware, como do software são abordados. A forma de implantar estes ao sistema é discorrido na seção seguinte. Por fim na última seção descrevemos sobre a plataforma web Pimatic utilizada para disponibilizar os dados.
 
 * [Características do Projeto](Projeto)
 * [Instruções para montagem](InstruçõesMontagem)
 * [Instruções para implantação do sistema](ImplantaçãoSistema)
-* [Planejamento de IoT com Nimbits](Nimbits)
 
 # Conclusões
-Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para monitorar remotamente a produção de energia de estações solares dispersas geograficamente, relacionando a produção de energia com fatores ambientais e obstruções ocasionais nas placas solares.
+Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para identificar pessoas e ativar ar condicionado automaticamente.
 
-Este sistema contou com três nós sensores que coletam dados e os enviam ao repetidor ou diretamente ao gateway via transmissão sem fio. Enquanto que o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos na nuvem pública da plataforma Nimbits.
+Este sistema contou com três nós sensores que coletam dados e os enviam ao repetidor ou diretamente ao gateway via transmissão sem fio. Enquanto que o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos na plataforma web Pimatic.
