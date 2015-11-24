@@ -13,7 +13,7 @@ O "Uno" significa "Um" em italiano, esse nome foi dado por essa ser considerada 
 ![unofrente](https://cloud.githubusercontent.com/assets/7485187/8312771/17340932-19b5-11e5-88c0-0a637bfb987b.jpg)
 
 ##Software
-Para programação no arduino, utiliza-se a linguagem Wiring. O ambiente de programação, para desenvolvimento é comumente o [Arduino IDE](https://www.arduino.cc/en/Main/Software), que facilita a criação de aplicações e sua gravação no dispositivo, sendo compatível com Windows, Mac OS X e Linux.
+Para programação no arduino, utiliza-se a linguagem Wiring. O ambiente de programação oferece recursos que facilitam a criação de aplicações e sua gravação no dispositivo.
 
 Os projetos (_Sketches_) são escritos na linguagem Wiring e salvos com a extensão `.ino`, possuem a estrutura:
 ```C
