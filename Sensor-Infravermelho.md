@@ -9,7 +9,7 @@ Os recursos físicos necessários para a criação de um sensor infravermelho ne
 
 ##Esquemático
 O esquemático a seguir ilustra a configuração física necessária.
-![sensor-infravermelho](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/gateway_InfraRed.png)
+![sensor-infravermelho](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/gateway_infraRed.png)
 
 Podemos resumir as configurações físicas da seguinte maneira:
 + Para o Módulo HC-SR501:
@@ -17,14 +17,15 @@ Podemos resumir as configurações físicas da seguinte maneira:
     + DATA (Verde): Arduino 3
     + GND (Preto): Arduino GND
 
-+ Para o Módulo NRF24L01:
-    + VCC (Vermelho): Arduino 3.3V
-    + GND (Preto): Arduino GND
-    + SCK (Verde): Arduino 13
-    + MISO (Rosa): Arduino 12
-    + MOSI (Azul): Arduino 11
-    + CSN (Amarelo): Arduino 6
-    + CE (Laranja): Arduino 5
+- Para o Módulo NRF24L01:
+  - GND (Preto): Arduino GND
+  - VCC (Vermelho): Arduino 3.3V
+  - CE  (Laranja): Arduino 9
+  - CSN (Amarelo) : Arduino 10
+  - SCK (Verde): Arduino 13
+  - MOSI (Azul): Arduino 11  
+  - MISO (Roxo): Arduino 12
+  - IRQ (Desconectado)
 
 ##Código
 O [código do sensor de temperatura e umidade](https://github.com/marcoosrs/solar-station/blob/master/sketchs/sensor_umidade_temperatura.ino), escrito na linguagem wiring, é utilizado para configurar o arduino como nó sensor, utilizando a biblioteca do mysensors, e fazer a leitura do sensor DHT11 (sensor de temperatura e humidade). Demais explanações são dadas logo abaixo.
