@@ -23,7 +23,14 @@ A elaboração do projeto dá-se de acordo com as configurações desejadas para
 Para facilitar a construção de uma rede de sensores de baixo custo é utilizado uma API chamada [MySensors](MySensors), está API fornece ferramentas para gerenciar e analisar os dados dos sensores. 
 
 
-Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a Figura X. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. Na Figura X podemos observar que o controlador está conectado ao gateway e a Internet diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser implementado em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop.
+Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a Figura X. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. 
+
+Na Figura X podemos observar que o controlador está conectado ao gateway e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop.
+
+#Paragrafo novo fala da montagem do gateway
+
+#Paragrafo pro sensor e atuador
+
 
 # Conclusões
 Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para identificar pessoas e ativar ar condicionado automaticamente.
