@@ -18,7 +18,20 @@ O objetivo deste trabalho é desenvolver um sistema de identificação de usuár
 
 ##Métodos
 
+-Ambientes Inteligentes
+A elaboração do projeto dá-se de acordo com as configurações desejadas para o ambiente inteligente criado, ou seja, uma sala com controle de temperatura e acesso autorizado. A aplicação consisti na construção de módulos sensores para coleta de informação do ambiente e disponibilização das informações com o objetivo de realizar o controle de temperatura automatizado da sala. Uma característica essencial em IoT é a capacidade dos dispositivos se comunicarem, direto ou indiretamente, com a internet. Uma arquitetura típica para isso consiste em uma construção de uma rede de dispositivos IoT com uma unidade de controle como dispositivo central, sensores, atuadores e módulos de comunicação. O dispositivo central, neste caso, é encarregado da comunicação coma internet.
 
+-Infraestrutura da IoT
+
+-Implementação do Nó Gateway 
+
+-Identificação por RFID
+
+-Nó Infra-Vermelho
+
+-Nó Sensor de Temperatura
+
+-Controlador
 # Conclusões
 Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para identificar pessoas e ativar ar condicionado automaticamente.
 
