@@ -27,9 +27,11 @@ Utilizando a API e as plataformas descritas é possível configurar uma infraest
 
 Na Figura X podemos observar que o controlador está conectado ao gateway e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop.
 
-#Paragrafo novo fala da montagem do gateway
+A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
-#Paragrafo pro sensor e atuador
+A infraestrutura da rede possui um nó responsável pela identificação do usuário, a implementação desse nó utiliza um leitor RFID, nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
+
+Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor DTH11.
 
 
 # Conclusões
