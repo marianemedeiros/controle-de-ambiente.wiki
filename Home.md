@@ -18,11 +18,11 @@ O objetivo deste trabalho é desenvolver um sistema de identificação de usuár
 
 ##Métodos
 
-A elaboração do projeto dá-se de acordo com as configurações desejadas para o ambiente inteligente criado, ou seja, uma sala com controle de temperatura e acesso autorizado. A aplicação consisti na construção de módulos sensores para coleta de informação do ambiente e disponibilização das informações com o objetivo de realizar o controle de temperatura automatizado da sala. Uma característica essencial em IoT é a capacidade dos dispositivos se comunicarem, direto ou indiretamente, com a internet. Uma arquitetura típica para isso consiste em uma construção de uma rede de dispositivos IoT com uma [unidade de controle](Unidade de controle) como dispositivo central, [sensores](Sensores), [atuadores](Atuadores) e [módulos de comunicação](Módulos de comunicação). O dispositivo central, neste caso, é encarregado da comunicação coma a internet. 
+A elaboração do projeto dá-se de acordo com as configurações desejadas para o ambiente inteligente criado, ou seja, uma sala com controle de temperatura e acesso autorizado. A aplicação consisti na construção de módulos sensores para coleta de informação do ambiente e disponibilização das informações com o objetivo de realizar o controle de temperatura automatizado da sala. Uma característica essencial em IoT é a capacidade dos dispositivos se comunicarem, direto ou indiretamente, com a internet. Uma arquitetura típica para isso consiste em uma construção de uma rede de dispositivos IoT com uma [unidade de controle](Unidade de controle) como dispositivo central, [sensores](Sensores), [atuadores](Atuadores) e [módulos de comunicação](Módulos de comunicação). O dispositivo central, neste caso, é encarregado da comunicação com a internet. 
 
 Para facilitar a construção de uma rede de sensores de baixo custo é utilizado uma API chamada [MySensors](MySensors), está API fornece ferramentas para gerenciar e analisar os dados dos sensores. 
 
-![Figura 1](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/DiagramaIot.png "Diagrama de IoT")
+![Figura 1: Visão geral do projeto](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/DiagramaIot.png "Diagrama de IoT")
 
 Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a Figura X. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. 
 
