@@ -1,4 +1,4 @@
-#Sensor infravermelho
+#Nó infravermelho
 ##Recursos
 Os recursos físicos necessários para a criação de um sensor infravermelho neste projeto são descritos abaixo:
 
@@ -28,3 +28,4 @@ Podemos resumir as configurações físicas da seguinte maneira:
   - IRQ (Desconectado)
 
 ##Código
+Explicar o [código Infravermelhor](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/noIR_3/noIR_3.ino), como funciona.
