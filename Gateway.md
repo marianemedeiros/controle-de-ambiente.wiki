@@ -14,4 +14,6 @@ Podemos resumir as configurações físicas da seguinte maneira:
   - MISO (Roxo): Arduino 12
   - IRQ (Desconectado)
 
-## TODO adicionar código do gateway
+###Gateway
+
+No [código do Gateway](), na funçao setup, o arduino é inicializado como gateway. Na função loop (loop principal do programa) o  gateway espera a mensagem destinada a ele e envia para interface serial. A função serialEvent é chamada toda vez ao término da função loop e caso haja dados na porta serial, populando assim a variável ‘inputString’ para ser enviada para o atuador.
