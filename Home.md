@@ -32,7 +32,7 @@ A [implementação do gateway](Gateway) é necessária para a ligação entre o 
 
 A infraestrutura da rede possui um nó responsável pela identificação do usuário, a implementação desse nó utiliza um leitor [RFID](RFID), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
 
-Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DTH11).
+Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
 
 # Conclusões
