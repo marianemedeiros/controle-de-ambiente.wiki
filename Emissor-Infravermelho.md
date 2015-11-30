@@ -1,3 +1,0 @@
-Existem sensores de infravermelho ativos e passivos. Um sensor de infravermelho ativo é composto por um emissor de luz infravermelha e um receptor, que reage a luz. Já um sensor de infravermelho passivo não emite luz infravermelha, mas apenas capta esse tipo de luz no ambiente. Neste trabalho utilizamos sensores infravermelhos ativos.
-
-![IR](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/IR.jpg)
