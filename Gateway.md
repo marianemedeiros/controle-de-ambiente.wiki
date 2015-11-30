@@ -16,4 +16,4 @@ Podemos resumir as configurações físicas da seguinte maneira:
 
 ###Implementação Gateway
 
-No [código do Gateway](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/SerialGateway.ino), TODO explicar o código do gateway.
+No [código do Gateway](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/SerialGateway/SerialGateway.ino), TODO explicar o código do gateway.
