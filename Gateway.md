@@ -2,4 +2,16 @@ O gateway é responsável pela ligação entre o controlador e os demais nós da
 
 ![Gateway](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/gateway.png)
 
+Podemos resumir as configurações físicas da seguinte maneira:
+
+- Para o Módulo Gateway:
+  - GND (Preto): Arduino GND
+  - VCC (Vermelho): Arduino 3.3V
+  - CE  (Laranja): Arduino 9
+  - CSN (Amarelo) : Arduino 10
+  - SCK (Verde): Arduino 13
+  - MOSI (Azul): Arduino 11  
+  - MISO (Roxo): Arduino 12
+  - IRQ (Desconectado)
+
 ## TODO adicionar código do gateway
