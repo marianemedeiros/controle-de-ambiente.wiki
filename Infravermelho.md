@@ -14,7 +14,7 @@ Desses 3 pinos:
 
 Como existem vários modelos destes sensores de 3 pinos, podem existir algumas variações entre eles, como por exemplo, os pinos GND e Vcc estarem alternados.
 
-O pino de sinal nos fornece uma corrente elétrica de duração de meio período da luz emitida, o que é um tempo muito pequeno, o que dificulta um pouco sua utilização.
+O pino de sinal nos fornece uma corrente elétrica de duração de meio período da luz emitida, o que é um tempo muito pequeno e dificulta sua utilização.
 
 
 O emissor é um componente de dois pinos:
@@ -22,6 +22,6 @@ O emissor é um componente de dois pinos:
 ![](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/emissorIR.png)
 
 Desses 2 pinos:
-- 2 é o GND.
-- 3 é o Sinal.
+- 1 é o GND.
+- 2 é o Sinal.
 
