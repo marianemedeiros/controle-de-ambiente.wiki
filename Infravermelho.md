@@ -3,9 +3,9 @@ Existem sensores de infravermelho ativos e passivos. Um sensor de infravermelho 
 
 Os sensores de presença que acendem as luzes na área comum dos condomínios são bons exemplos de sensores de infravermelho passivos, eles identificam a presença das pessoas pela radiação infravermelha decorrente do calor que seus corpos emitem.
 
-Pode-se dizer que o sensor de infravermelho, de fato, é o receptor, um componente de três pinos que mede a frequência da luz.
+O receptor é um componente de três pinos:
 
-![]()
+![](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/receptor.jpg)
 
 Desses 3 pinos:
 - 1 é o Vcc. 
@@ -16,4 +16,11 @@ Como existem vários modelos destes sensores de 3 pinos, podem existir algumas v
 
 O pino de sinal nos fornece uma corrente elétrica de duração de meio período da luz emitida, o que é um tempo muito pequeno, o que dificulta um pouco sua utilização.
 
+
+O emissor é um componente de dois pinos:
 ![](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/emissorIR.png)
+Desses 2 pinos:
+- 1 é o Vcc. 
+- 2 é o GND.
+- 3 é o Sinal.
+
