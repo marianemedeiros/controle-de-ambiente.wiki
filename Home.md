@@ -30,7 +30,7 @@ Na Figura X podemos observar que o controlador está conectado ao gateway e a In
 
 A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
-A infraestrutura da rede possui um nó responsável pela identificação do usuário, a implementação desse nó utiliza um leitor [RFID](RFID), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
+A infraestrutura da rede possui um nó responsável pela identificação do usuário, a implementação desse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
 
 Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
