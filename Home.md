@@ -1,7 +1,7 @@
 #Introdução
 [Internet das Coisas (IoT)](Internet das Coisas) é uma rede de objetos físicos exclusivamente identificáveis, também chamados de "coisas", incorporada com eletrônicos, softwares, sensores e conectividade que permita alcançar um melhor serviço através da troca de dados entre os dispositivos. 
 
-Um [microcontrolador](Microcontroladores) portanto, é um conjunto de componentes físicos, contendo memória e periféricos de entrada e saída, que pode ser programado para uma função específica. Os [microcontroladores](Microcontroladores) diferem-se dos microprocessadores pois integram elementos adicionais em sua estrutura interna, como memória de leitura e escrita, dispositivos periféricos como conversores analógico/digitais, entre outros.
+Um [microcontrolador](Microcontroladores), é um conjunto de componentes físicos, contendo memória e periféricos de entrada e saída, que pode ser programado para uma função específica. Os [microcontroladores](Microcontroladores) diferem-se dos microprocessadores pois integram elementos adicionais em sua estrutura interna, como memória de leitura e escrita, dispositivos periféricos como conversores analógico/digitais, entre outros.
 
 Outro conceito importante é o de [sensores](Sensores) e [atuadores](Atuadores). Um sensor transforma uma grandeza física, como por exemplo a umidade, em um sinal elétrico. Enquanto que um [atuador](Atuadores) faz o caminho inverso, transformando um sinal elétrico em uma grandeza física, como o movimento ou calor, por exemplo.
 
