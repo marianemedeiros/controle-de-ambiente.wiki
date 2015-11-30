@@ -22,7 +22,6 @@ O emissor é um componente de dois pinos:
 ![](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/emissorIR.png)
 
 Desses 2 pinos:
-- 1 é o Vcc. 
 - 2 é o GND.
 - 3 é o Sinal.
 
