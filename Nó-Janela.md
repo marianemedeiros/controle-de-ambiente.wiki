@@ -20,7 +20,6 @@ Os recursos físicos necessários para a criação do Nó Janela neste projeto s
 O esquemático a seguir ilustra a configuração física necessária. 
 ![Esquema do Nó Janela](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/led_bb.png)
 
-Podemos resumir as configurações físicas da seguinte maneira:
 
 Podemos resumir as configurações físicas da seguinte maneira:
 - Para o LED:
