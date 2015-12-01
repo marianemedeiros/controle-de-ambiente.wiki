@@ -1,4 +1,4 @@
-#Sensor de Temperatura e Umidade (DHT11)
+#Nó Sensor de Temperatura e Umidade (DHT11)
 
 ##Recursos
 Os recursos físicos necessários para a criação de um sensor de umidade e temperatura neste projeto são descritos abaixo:
