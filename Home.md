@@ -35,8 +35,6 @@ A infraestrutura da rede possui um nó responsável pela identificação do usu�
 Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
 #Detalhes do projeto
-#Projeto
-
 * [Modelo Conceitual](Conceitual)
 * [Modelo Instrucional](Instrucional)
 * [Metadados](MetaDados)
