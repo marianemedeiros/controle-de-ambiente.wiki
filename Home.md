@@ -44,7 +44,7 @@ Para a realização deste projeto, diversos componentes são necessários. A seg
 
 ##Hardware
 Os componentes de hardware utilizados:
-* [Arduino] Uno R3 (Arduino)
+* [Arduino](Arduino) Uno R3 
 * [Sensor de Temperatura e Umidade](Nó Sensor DHT11) [(DHT11)](DHT11)
 * [Tranceptor Wireless (nRF24L01)](nRF24L01)
 * [Raspberry Pi (Modelo B)](RaspberryPi)
