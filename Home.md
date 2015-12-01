@@ -30,7 +30,7 @@ Na Figura 1 podemos observar que o controlador está conectado ao gateway e a In
 
 A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
-No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso (implementamos um nó com sensor de temperatura e umidade)[Implementação DTH11] (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
+No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso [implementamos um nó com sensor de temperatura e umidade](Implementação DTH11) (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
 
 É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
 
