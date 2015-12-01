@@ -35,15 +35,15 @@ A infraestrutura da rede possui um nó responsável pela identificação do usu�
 Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
 #Detalhes do projeto
+
+Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware e software são listados, suas funções específicas e preços são descritas. 
+
 * [Modelo Conceitual](Conceitual)
 * [Modelo Instrucional](Instrucional)
 * [Metadados](MetaDados)
 
-#Dispositivos
-Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware, quanto de software são listados e suas funções específicas e justificações dentro deste trabalho são descritas. Por fim, a organização e combinação realizada com esses recursos a fim de obter componentes mais completos podem ser aplicados análogamente à diversos casos.
-
 ##Hardware
-Os componentes de hardware utilizados neste projeto são:
+Os componentes de hardware utilizados:
 * [Arduino Uno R3](Arduino)
 * [Sensor de Temperatura e Umidade (DHT11)](DHT11)
 * [Sensor de Presença (HC-SR501)](HC-SR501)
@@ -55,16 +55,7 @@ Os componentes de hardware utilizados neste projeto são:
 * [MySensors](MySensors)
 * [Pimatic](Pimatic)
 
-##Organização
-A Figura seguinte apresenta a organização dos componentes utilizados neste trabalho.
-
-![organizacao](https://cloud.githubusercontent.com/assets/7485187/8683789/1984e390-2a4b-11e5-93ec-a6c77310ce11.png)
-
-Como mostrado, três nós sensores coletam dados e os enviam ao repetidor via transmissão sem fio, e este por sua vez somente repassa a mensagem ao gateway através também de uma comunicação sem fio. Enquanto isso, o gateway envia os dados recebidos do repetidor ao computador central via comunicação serial. Por fim, os dados são salvos em uma nuvem. 
-
-Caso os sensores estejam suficientemente próximos ao gateway, o uso do repetidor é dispensável.
-
-#Estrutura dos produtos
+##Custos
 Segue a tabela com o custo médio dos produtos utilizados neste projeto.
 
 | Produto | Quantidade | Preço Médio Unitario | Preço Médio Total |
