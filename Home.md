@@ -24,7 +24,7 @@ Para facilitar a construção de uma rede de sensores de baixo custo é utilizad
 
 ![Figura 1: Visão geral do projeto](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/DiagramaIot.png)
 
-Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a [Figura Figura 1: Visão geral do projeto]. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. 
+Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a figura acima. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. 
 
 Na Figura 1 podemos observar que o controlador está conectado ao gateway e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop.
 
