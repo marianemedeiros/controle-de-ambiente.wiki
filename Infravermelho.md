@@ -25,3 +25,4 @@ Desses 2 pinos:
 - 1 é o GND.
 - 2 é o Sinal.
 
+Para mais informações de como controlar o ar-condicionado utilizando infravermelho acesse: http://labdegaragem.com/profiles/blogs/controlando-ar-condicionado-utilizando-arduino-e-led
