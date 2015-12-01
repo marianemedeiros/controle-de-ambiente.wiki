@@ -30,7 +30,9 @@ Na Figura 1 podemos observar que o controlador está conectado ao gateway e a In
 
 A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
-A infraestrutura da rede possui um nó responsável pela identificação do usuário, a implementação desse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
+No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso (implementamos um nó com sensor de temperatura e umidade)[Implementação DTH11] (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
+
+É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
 
 Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
@@ -82,4 +84,3 @@ Para compras estrangeiras, o custo pode ser mais baixo, contudo o tempo de entre
 
 # Conclusões
 Neste trabalho, desenvolvemos um sistema que utiliza hardwares e softwares livres e/ou de baixo custo para identificar pessoas e ativar ar condicionado automaticamente.
-
