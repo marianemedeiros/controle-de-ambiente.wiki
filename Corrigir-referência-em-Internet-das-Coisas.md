@@ -1,1 +1,0 @@
-Corrigir referência em Internet das Coisas: Atzori et al. 2010. Pode fazer como na Wikipedia, com a referência completa no rodapé da página.
