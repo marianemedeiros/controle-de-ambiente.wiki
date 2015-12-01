@@ -1,4 +1,3 @@
-# TODO Ir para o home talvez
 #Projeto
 
 * [Modelo Conceitual](Conceitual)
