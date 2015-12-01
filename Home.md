@@ -36,7 +36,7 @@ Exitem a presença de um nó sensor para o monitoramento da temperatura externa,
 
 #Detalhes do projeto
 
-Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de hardware e software são listados, suas funções específicas e preços são descritas. 
+Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de projeto, hardware e software são listados, suas funções específicas e preços são descritas. 
 
 * [Modelo Conceitual](Conceitual)
 * [Modelo Instrucional](Instrucional)
