@@ -5,3 +5,4 @@ Configurações específicas para cada sensor são necessárias. Desta forma, in
 * [Sensor de Temperatura e Umidade] (Nó-Sensor-DHT11)
 * [Atuador Infravermelho que gerencia o Ar-Condicionado] (Nó-infravermelho)
 * [Atuador responsável por abrir e fechar a janela] (Nó-Janela)
+* [Sensor de Identificação RFID](Nó-Identificador-por-Radiofrequência)
