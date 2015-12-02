@@ -4,7 +4,17 @@ A Internet das Coisas mudará tudo, inclusive nós mesmos. Considerando o impact
 
 Podemos dividir a Internet em três fases. A primeira fase é a Internet como uma rede de computadores. Na segunda fase a Internet pode ser considerada uma rede de pessoas e comunidades e atualmente estamos vivendo a evolução para terceira fase, a Internet das Coisas (IoT). Nesta fase a rede passa a interligar vários tipos de objetos e dispositivos inteligentes do nosso cotidiano que vão interagir entre si e conosco segundo o [NIC.br](http://www.nic.br/videos/ver/a-internet-das-coisas-explicada-pelo-nic-br/). A ideia básica de IoT consiste na presença de uma diversidade de objetos que interagem e cooperam entre si a fim de atingir um objetivo comum <sup id="a1">[[1](#f1)]</sup>. Para tal compartilham informações utilizando métodos de endereçamento único e protocolos de comunicação padronizados.
 
+Aplicação usando IoT permitem que médicos e hospitais podem coletar e organizar dados vindos de dispositivos médicos conectados, incluindo wearables e monitores de saúde instalados nas casas. Outra aplicação seria na agricultura onde sensores podem ser usados para monitorar temperatura do ar, do solo, velocidade do vento, umidade, radiação solar, probabilidade de chuva, umidade das folhas e coloração das frutas. Agricultores podem melhorar seus rendimentos utilizando estes dados para ajustar fatores como horários e quantidades de irrigação e períodos de colheita.
 
+Produtos e projetos que utilizam IoT:
+
++ [Nest Learning Thermostat](https://nest.com/thermostat/meet-nest-thermostat/);
++ [Nike FuelBand SE](http://www.nike.com/us/en_us/c/nikeplus-fuel);
++ [Stir Kinetic Desk](http://www.stirworks.com/);
++ [Skully Hemelts](http://www.skully.com/);
++ [Skully Hemelts](http://gojiaccess.com/);
++ [ToyMail](http://www.toymail.co/);
++ [T-Jacket](http://www.mytjacket.com/).
 
 ###REFERÊNCIAS
 <b id=f1>[1]</b> ATZORI, Luigi; IERA, Antonio; MORABITO, Giacomo. The internet of things: A survey. Computer networks, v. 54, n. 15, p. 2787-2805, 2010.
