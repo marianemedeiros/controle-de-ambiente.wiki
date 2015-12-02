@@ -12,7 +12,7 @@ Outro conceito importante é o de [sensores](Sensores) e [atuadores](Atuadores).
 O objetivo deste trabalho é desenvolver um sistema de identificação de usuários (professores) e ativação automática do ar-condicionado, criando assim um ambiente inteligente com componentes de [IoT](Internet das Coisas).
 
 ##Metas
-1. Criar um dispositivo para identificação de usuário, para tal utilizamos um [sensor de identificação RFID](Nó Identificador por Radiofrequência) que a partir de etiquetas com um ID é possível identificar o usuário.
+1. Criar um dispositivo para identificação de usuário, para tal utilizamos um [sensor de identificação RFID](Nó Sensor RFID) que a partir de etiquetas com um ID é possível identificar o usuário.
 2. Criar um dispositivo que dado a identificação feita no passo anterior transmita, através de um emissor infravermelho, para o ar-condicionado comandos de ligar temperatura desejada pelo usuário e também para desligar quando sair da sala.
 3. Criar dispositivo que permita a retransmissão de dados coletados.
 4. Criar dispositivo que colete dados transmitidos pelos dispositivos e que transmita os dados para um servidor.
