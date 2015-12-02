@@ -40,6 +40,8 @@ O sistema deve ser capaz de controlar o ar condicionado e uma janela. Esse contr
 
 O ultimo nó implementado é representado pelo id 5 e responsável por coletar informações de temperatura e umidade externa. Esse nó utiliza um sensor DTH11 e a sua implementação é idêntica a implementação do nó com id 1 e pode ser visualizada [aqui](Implementação DTH11). 
 
+Visto que para um correto funcionamento da rede é necessário a implementação de todos os nós, pois estes coletam informações necessárias do ambiente para que atuadores possam controlar a sala de forma inteligente. Para mais detalhes pode-se consultar a página [instruções de montagem](Instruções Montagem), na qual a estrutura do projeto está descrita me tópicos.
+
 #Detalhes do projeto
 
 Para a realização deste projeto, diversos componentes são necessários. A seguir, os recursos de projeto, hardware e software são listados, suas funções específicas e preços são descritas. 
