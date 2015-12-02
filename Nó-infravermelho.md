@@ -6,6 +6,7 @@ Os recursos físicos necessários para a criação de um sensor infravermelho ne
 - 01 Sensor [Infravermelho](https://github.com/marianemedeiros/controle-de-ambiente/wiki/DHT11)
 - 01 Módulo [NRF24L01] (https://github.com/marianemedeiros/controle-de-ambiente.wiki.git)
 - 09 Conectores
+- 01 [Protoboard](Protoboard)
 
 ##Esquemático
 O esquemático a seguir ilustra a configuração física necessária.
