@@ -1,4 +1,4 @@
-#Nó Radio Frequência
+#Nó Identificador por Radiofrequência
 
 RFID
   - SDA: Amarelo - pino6
