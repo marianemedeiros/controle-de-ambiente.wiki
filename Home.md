@@ -27,7 +27,7 @@ A [implementação do gateway](Gateway) é necessária para a ligação entre o 
 
 No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso [implementamos um nó com sensor de temperatura e umidade](Implementação DTH11) (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
 
-É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.    
+É [implementado um nó para identificação do usuário](Nó Sensor RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.    
 
 Após a construção do dispositivo que dado a identificação transmita para o ar condicionado o comando de ligar na temperatura desejada pelo usuário. Esse nó é identificado pelo id 3 e utiliza um led infravermelho para realizar a comunicação com o ar condicionado, para detalhes da implementação desse consulte a página de [implementação do nó infravermelho](Nó infravermelho).
 
