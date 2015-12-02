@@ -5,7 +5,7 @@ Um [microcontrolador](Microcontroladores) é um conjunto de componentes físicos
 
 Outro conceito importante é o de [sensores](Sensores) e [atuadores](Atuadores). Um sensor transforma uma grandeza física, como por exemplo a umidade, em um sinal elétrico. Enquanto que um [atuador](Atuadores) faz o caminho inverso, transformando um sinal elétrico em uma grandeza física, como o movimento ou calor, por exemplo.
 
-[Pimatic](Pimatic) é um framework de automação residencial que é executado em Node.js. Ele fornece uma plataforma extensível comum para controle de casa e tarefas de automação.
+[Pimatic](Pimatic) é um framework de automação residencial que é executado em Node.js. Ele fornece uma plataforma extensível comum para controle de casa e tarefas de automação. Neste trabalho utilizamos também a [MySensors](MySensors), uma API que possibilita a construção de uma rede de sensores de baixo custo. Além disso, essa API fornece ferramentas para gerenciar e analisar os dados dos sensores. A biblioteca facilita a implementação por possuir muitos exemplos e abstrair protocolos de comunicação entre os nós da rede.
 
 
 #Objetivo
