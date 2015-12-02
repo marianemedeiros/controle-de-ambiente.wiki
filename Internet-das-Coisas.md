@@ -7,4 +7,4 @@ Podemos dividir a Internet em três fases. A primeira fase é a Internet como um
 
 
 ###REFERÊNCIAS
-<b>1.</b> Colocar a referência do Atzori et al. 2010.
+<b>[1]</b> ATZORI, Luigi; IERA, Antonio; MORABITO, Giacomo. The internet of things: A survey. Computer networks, v. 54, n. 15, p. 2787-2805, 2010.
