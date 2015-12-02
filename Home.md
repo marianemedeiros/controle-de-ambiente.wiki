@@ -52,10 +52,6 @@ Os componentes de hardware utilizados:
 * [Tranceptor Wireless (nRF24L01)](nRF24L01)
 * [Raspberry Pi (Modelo B)](RaspberryPi)
 
-##Software
-* [MySensors](MySensors)
-* [Pimatic](Pimatic)
-
 ##Custos
 Segue a tabela com o custo médio dos produtos utilizados neste projeto.
 
