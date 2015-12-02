@@ -2,9 +2,9 @@
 ##Recursos
 Os recursos físicos necessários para a criação de um sensor infravermelho neste projeto são descritos abaixo:
 
-- 01 [Arduino](https://github.com/marianemedeiros/controle-de-ambiente/wiki/Arduino)
-- 01 Sensor [Infravermelho](https://github.com/marianemedeiros/controle-de-ambiente/wiki/DHT11)
-- 01 Módulo [NRF24L01] (https://github.com/marianemedeiros/controle-de-ambiente.wiki.git)
+- 01 [Arduino](Arduino)
+- 01 Sensor [Infravermelho](Infravermelho)
+- 01 Módulo [NRF24L01] (NRF24L01)
 - 09 Conectores
 - 01 [Protoboard](Protoboard)
 
