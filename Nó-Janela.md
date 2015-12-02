@@ -13,6 +13,7 @@ Os recursos físicos necessários para a criação do Nó Janela neste projeto s
 - 01 Módulo [NRF24L01](nRF24L01)
 - 10 Conectores
 - 01 Resistor
+- 01 [Protoboard](Protoboard)
 
 
 ##Esquemático
