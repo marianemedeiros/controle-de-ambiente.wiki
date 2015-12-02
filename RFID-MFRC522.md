@@ -14,3 +14,6 @@ O leitor RFID tem 8 pinos que seguem a seguinte sequência de ligação. Atenç�
 * Pino GND  ligado no pino GND do Arduino
 * Pino RST ligado na porta 9 do Arduino
 * Pino 3.3 – ligado ao pino 3.3 V do Arduino
+
+
+A especificações desse componente pode são apresentadas no [datasheet](http://www.elecrow.com/download/MFRC522%20Datasheet.pdf).
