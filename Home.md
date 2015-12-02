@@ -27,7 +27,7 @@ Para facilitar a construção de uma rede de sensores de baixo custo é utilizad
 
 Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a figura acima. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós sensores e atuadores. 
 
-Na Figura 1 podemos observar que o controlador está conectado ao _gateway_ e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop. Neste trabalho [implementamos o controlador em um desktop](Implementação do Controlador).
+Na Figura 1 podemos observar que o controlador está conectado ao _gateway_ e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](RaspberryPi), BeagleBone ou Desktop. Neste trabalho [implementamos o controlador em um desktop](Implementação do Controlador).
 
 A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
