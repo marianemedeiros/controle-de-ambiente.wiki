@@ -11,3 +11,5 @@ A Figura apresentada a seguir ilustra o sensor DHT11 e como o mesmo deve ser uti
 * **Data** (2): Pino de saída de dados.
 * **NC** (3): Pino não utilizado.
 * **GND** (4): Pino Ground.
+
+Para mais informações desse sensor consulte o datasheet no [link](http://akizukidenshi.com/download/ds/aosong/DHT11.pdf)
