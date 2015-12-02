@@ -6,5 +6,5 @@ Podemos dividir a Internet em três fases. A primeira fase é a Internet como um
 
 
 
-REFERÊNCIAS
+#REFERÊNCIAS
 <b id="f1">1</b> Colocar a referência do Atzori et al. 2010. [↩](#a1)
