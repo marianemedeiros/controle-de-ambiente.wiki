@@ -24,15 +24,18 @@ Para facilitar a construção de uma rede de sensores de baixo custo é utilizad
 
 ![Figura 1: Visão geral do projeto](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/DiagramaIot.png)
 
-Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a figura acima. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós  sensores e atuadores. 
+Utilizando a API e as plataformas descritas é possível configurar uma infraestrutura para a rede Iot, como ilustra a figura acima. A rede implementada neste trabalho é constituída por três componentes: [controlador](Controlador), [_gateway_](Gateway) e nós sensores e atuadores. 
 
-Na Figura 1 podemos observar que o controlador está conectado ao gateway e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop.
+Na Figura 1 podemos observar que o controlador está conectado ao _gateway_ e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](Raspberry Pi), BeagleBone ou Desktop. Neste trabalho [implementamos o controlador em um desktop](Implementação do Controlador).
 
 A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
 
 No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso [implementamos um nó com sensor de temperatura e umidade](Implementação DTH11) (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
 
-É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.   
+É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.    
+
+Após a construção do dispositivo que dado a identificação transmita para o ar condicionado o comando de ligar na temperatura desejada pelo usuário. Esse nó é identificado pelo id 3 e utiliza um led infravermelho para realizar a comunicação com o ar condicionado, detalhes da implementação desse nó pode ser consultado [aqui](Nó infravermelho).
+
 
 Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
 
