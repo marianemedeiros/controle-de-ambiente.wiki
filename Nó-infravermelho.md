@@ -29,8 +29,6 @@ Podemos resumir as configurações físicas da seguinte maneira:
   - IRQ (Desconectado)
 
 ##Código
-[código Infravermelhor](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/noIR_3/noIR_3.ino), como funciona.
-
-
 O código do [código Infravermelhor](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/noIR_3/noIR_3.ino) escrito na linguagem wiring, é utilizado para configurar o Arduino como nó sensor e atuador, utilizando a biblioteca do mysensors, para enviar a temperatura ideal para o controlador e para realizar o gerenciamento do ar-condicionado de acordo com o ID recebido pelo [nó sensor RFID](Nó Sensor RFID).
+
 A função sendraw é responsável por enviar a mensagem para o ar-condicionado (pelo infravermelho), ela utiliza a biblioteca IRSender para enviar tal mensagem. A função gerenciaAr() é responsável por armazenar as mensagens do ar-condicionado, contendo, por exemplo, a temperatura ideal de cada usuário registrado, ou seja, os cartões válidos contidos no nó [Nó Sensor RFID](Nó Sensor RFID). A função incomingMessage é responsável por receber mensagens dos nós [Nó Janela](Nó Janela) que gerencia a trava e do nó [Nó Sensor RFID](Nó Sensor RFID) que possui o ID do usuário.
