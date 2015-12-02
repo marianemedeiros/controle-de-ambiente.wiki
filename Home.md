@@ -11,12 +11,6 @@ Outro conceito importante é o de [sensores](Sensores) e [atuadores](Atuadores).
 #Objetivo
 O objetivo deste trabalho é desenvolver um sistema de identificação de usuários (professores) e ativação automática do ar-condicionado, criando assim um ambiente inteligente com componentes de [IoT](Internet das Coisas).
 
-##Metas
-1. Criar um dispositivo para identificação de usuário, para tal utilizamos um [sensor de identificação RFID](Nó Sensor RFID) que a partir de etiquetas com um ID é possível identificar o usuário.
-2. Criar um dispositivo que dado a identificação feita no passo anterior transmita, através de um emissor infravermelho, para o ar-condicionado comandos de ligar temperatura desejada pelo usuário e também para desligar quando sair da sala.
-3. Criar dispositivo que permita a retransmissão de dados coletados.
-4. Criar dispositivo que colete dados transmitidos pelos dispositivos e que transmita os dados para um servidor.
-
 ##Métodos
 
 A elaboração do projeto dá-se de acordo com as configurações desejadas para o ambiente inteligente criado, ou seja, uma sala com controle de temperatura e acesso autorizado. A aplicação consisti na construção de módulos sensores para coleta de informação do ambiente e disponibilização das informações com o objetivo de realizar o controle de temperatura automatizado da sala. Uma característica essencial em IoT é a capacidade dos dispositivos se comunicarem, direto ou indiretamente, com a internet. Uma arquitetura típica para isso consiste em uma construção de uma rede de dispositivos IoT com uma [unidade de controle](Unidade de controle) como dispositivo central, [sensores](Sensores), [atuadores](Atuadores) e [módulos de comunicação](Módulos de comunicação). O dispositivo central, neste caso, é encarregado da comunicação com a internet. 
