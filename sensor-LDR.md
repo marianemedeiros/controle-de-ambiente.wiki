@@ -2,10 +2,10 @@
 
 ##Recursos
 Os recursos físicos necessários para a criação de um sensor de umidade e temperatura neste projeto são descritos abaixo:
-+ 01 Arduino
++ 01 [Arduino](Arduino)
 + 01 LDR
 + 01 Resistor de 10Kohms
-+ 01 Módulo NRF24L01
++ 01 Módulo [NRF24L01](NRF24L01)
 + 10 Conectores
 
 ##Esquemático
