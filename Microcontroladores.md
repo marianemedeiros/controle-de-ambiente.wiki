@@ -1,2 +1,10 @@
-Microcontroladores são microprocessadores que podem ser programados para funções específicas. Em geral, eles são usados para controlar circuitos e, por isso, são comumente encontrados em outros dispositivos. Com freqüências de clock de poucos MHz (Megahertz) ou talvez menos, os microcontroladores operam a uma freqüência muito baixa se comparados com os microprocessadores, no entanto são adequados para a maioria das aplicações usuais como por exemplo controlar uma máquina de lavar roupas ou uma esteira de chão de fábrica. O seu consumo em geral é relativamente pequeno, normalmente na casa dos miliwatts e possuem geralmente habilidade para entrar em modo de espera (Sleep ou Wait) aguardando por uma interrupção ou evento externo, como por exemplo o acionamento de uma tecla, ou um sinal que chega via uma interface de dados. O consumo destes microcontroladores em modo de espera pode chegar na casa dos nanowatts, tornando-os ideais para aplicações onde a exigência de baixo consumo de energia é um fator decisivo para o sucesso do projeto.
-O microcontrolador que é utilizado é o mesmo encontrado no arduino UNO. 
+#Microcontroladores
+
+ Microcontrolador é um pequeno computador em um único circuito integrado o qual contém um núcleo de processador, memória e periféricos programáveis de entrada e saída. Os microcontroladores são concebidos para aplicações embarcadas, em contraste com os microprocessadores utilizados em computadores pessoais ou outras aplicações de uso geral. Em geral, eles são usados para controlar circuitos e, por isso, são comumente encontrados em outros dispositivos.
+
+##Aplicações
+Microcontroladores são geralmente utilizados em automação e controle de produtos e periféricos, como sistemas de controle de motores automotivos, controles remotos, máquinas de escritório e residenciais, brinquedos, sistemas de supervisão, etc. Por reduzir o tamanho, custo e consumo de energia, e se comparados à forma de utilização de microprocessadores convencionais, aliados a facilidade de desenho de aplicações, juntamente com o seu baixo custo, os microcontroladores são uma alternativa eficiente para controlar muitos processos e aplicações.
+
+O microcontrolador que é utilizado no projeto é o mesmo encontrado no [arduino Uno](Arduino Uno).
+
+![](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/microcontroladores.jpg) 
