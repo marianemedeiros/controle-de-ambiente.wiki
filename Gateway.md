@@ -1,5 +1,5 @@
 O gateway é responsável pela ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode ser entendido pelo controlador.
-O transmissor e emissor de rádio utilizado foi o [nRF24L01](nRF24L01). A imagem abaixo demonstramos o esquemático  do Gateway implementado para este projeto.
+O transmissor e receptor de rádio utilizado foi o [nRF24L01](nRF24L01). A imagem abaixo demonstramos o esquemático  do Gateway implementado para este projeto.
 
 ![Gateway](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/gateway.png)
 
