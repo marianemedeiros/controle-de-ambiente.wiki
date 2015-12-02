@@ -1,3 +1,3 @@
-A figura seguinte ilustra o modelo instrucional deste projeto, denotando o objeto de aprendizagem.
+A figura seguinte ilustra o modelo instrucional deste projeto.
 
-![modelo instrucional](https://cloud.githubusercontent.com/assets/7485187/8683145/632bd20a-2a47-11e5-93fe-7239ffcd07c8.png)
+![modelo instrucional](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/images/mapa%20instrucional.png)
