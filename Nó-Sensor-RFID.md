@@ -7,6 +7,7 @@ Os recursos físicos necessários para a criação de um sensor de umidade e tem
    - 01 Módulo [NRF24L01](NRF24L01)
    - 22 Conectores
    - 02 [LED](LED)
+   - 01 [Protoboard](Protoboard)
 
 ##Esquemático
 
