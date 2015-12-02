@@ -34,10 +34,11 @@ No ambiente simulado nesse projeto é desejável saber a temperatura interna da 
 
 É [implementado um nó para identificação do usuário](Implementação nó RFID), esse nó é identificado na rede pelo id 2 como pode ser observado na figura da infraestrutura da rede. Esse nó utiliza um leitor [RFID](RFID MFRC522), nessa estrutura também é presente um nó atuador para controlar o ar condicionado. Esses dois nós se comunicam diretamente passando mensagens contendo o ID do usuário.    
 
-Após a construção do dispositivo que dado a identificação transmita para o ar condicionado o comando de ligar na temperatura desejada pelo usuário. Esse nó é identificado pelo id 3 e utiliza um led infravermelho para realizar a comunicação com o ar condicionado, detalhes da implementação desse nó pode ser consultado [aqui](Nó infravermelho).
+Após a construção do dispositivo que dado a identificação transmita para o ar condicionado o comando de ligar na temperatura desejada pelo usuário. Esse nó é identificado pelo id 3 e utiliza um led infravermelho para realizar a comunicação com o ar condicionado, para detalhes da implementação desse consulte a página de [implementação do nó infravermelho](Nó infravermelho).
 
+O sistema deve ser capaz de controlar o ar condicionado e uma janela. Esse controle deve ser realizado com base nos dados obtidos por sensores de internos, externos e na temperatura ideal desejada pelo usuário. Dessa forma o sistema deve ser inteligente para verificar a necessidade de ligar o ar condicionado ou abrir a janela, como exemplo se a temperatura externa estiver inferior a temperatura desejada, então a janela deverá ser aberta e ar condicionado desligado. O nó responsável pelo funcionamento da janela e representado pelo id 4 e pode se comunicar diretamente com o nó infravermelho. Para a implementação desse nó consulte a pagina [implementação do nó janela](Nó Janela).
 
-Exitem a presença de um nó sensor para o monitoramento da temperatura externa, esse nó é implementado utilizando um sensor [DHT11](DHT11).
+O ultimo nó implementado é representado pelo id 5 e responsável por coletar informações de temperatura e umidade externa. Esse nó utiliza um sensor DTH11 e a sua implementação é idêntica a implementação do nó com id 1 e pode ser visualizada [aqui](Implementação DTH11). 
 
 #Detalhes do projeto
 
