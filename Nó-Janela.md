@@ -40,4 +40,8 @@ Podemos resumir as configurações físicas da seguinte maneira:
   - IRQ (Desconectado)
 
 ##Código
-Explicar o [código do nó janela](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/noJanela_4/noJanela_4.ino), como funciona.
+O [código do nó janela](https://github.com/marianemedeiros/controle-de-ambiente/blob/master/codigos/noJanela_4/noJanela_4.ino) escrito na linguagem wiring, é utilizado para configurar o Arduino como nó sensor, utilizando a biblioteca do mysensors, para enviar a temperatura do usuário e também envia uma mensagem para o nó [nó infravermelho](Nó infravermelho) contendo a TRAVA, que simboliza se a janela está aberta ou fechada.
+
+
+Na função setup, o nó é inicializado com o ID definido no MySensors e se identifica como um atuador relay para o controlador. Na função loop (o loop principal do programa), na função loop é feita uma chamada da função gw.process(), que é para a biblioteca MySensors realizar as rotinas necessárias para a comunicação. A função
+incomingMessage é resposável por receber a mensagem para ligar e desligar o relay. Quando o relay muda de estado é mandando uma mensagem para o [nó infravermelho](Nó infravermelho) ativando e desativando a trava.
