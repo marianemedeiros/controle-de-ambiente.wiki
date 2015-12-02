@@ -1,1 +1,0 @@
-#Nó Radio Frequência
