@@ -1,3 +1,8 @@
+# Metadados
+
+Segue abaixo os metadados para descrição e caracterização do objeto de aprendizagem. Este foi escrito utilizando o LOMv1.0.
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <lom xmlns="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ltsc.ieee.org/xsd/LOM http://ltsc.ieee.org/xsd/lomv1.0/lom.xsd">
 
    <general>
@@ -246,3 +251,4 @@
       </keyword>
    </classification>
 </lom>
+```
