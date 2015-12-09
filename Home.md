@@ -23,7 +23,7 @@ Utilizando a API e as plataformas descritas é possível configurar uma infraest
 
 Na Figura 1 podemos observar que o controlador está conectado ao _gateway_ e a Internet, diferentemente dos outros nós esse componente de rede necessita de maior poder de processamento e deve ser [implementado](Controlador) em hardware mais robusto, como [Raspberry Pi](RaspberryPi), BeagleBone ou Desktop. Neste trabalho [implementamos o controlador em um desktop](Implementação do Controlador).
 
-A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador.
+A [implementação do gateway](Gateway) é necessária para a ligação entre o controlador e os demais nós da rede. Ele traduz as mensagens do rádio para um protocolo que pode se entendido pelo controlador. Por padrão o gateway é representado pelo id 0.
 
 No ambiente simulado nesse projeto é desejável saber a temperatura interna da sala, para isso [implementamos um nó com sensor de temperatura e umidade](Implementação DTH11) (DTH11). Esse nó pode ser identificado na figura pelo id 1.  
 
