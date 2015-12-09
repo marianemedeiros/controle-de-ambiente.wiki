@@ -1,8 +1,3 @@
-# Metadados
-
-Segue abaixo os metadados para descrição e caracterização do objeto de aprendizagem. Este foi escrito utilizando o LOMv1.0.
-
-```xml
 <?xml version="1.0" encoding="UTF-8"?>
 <lom xmlns="http://ltsc.ieee.org/xsd/LOM" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://ltsc.ieee.org/xsd/LOM http://ltsc.ieee.org/xsd/lomv1.0/lom.xsd">
 
@@ -170,6 +165,7 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
          <string language="en">Build-essential</string>
       </installationRemarks>
       <otherPlatformRequirements>
+         <string language="en">Arduino IDE</string>
          <string language="en">Pimatic</string>
       </otherPlatformRequirements>
       <duration>
@@ -180,11 +176,11 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
    <educational>
       <interactivityType>
          <source>LOMv1.0</source>
-         <value>expositive</value>
+         <value>Higher education</value>
       </interactivityType>
       <learningResourceType>
          <source>LOMv1.0</source>
-         <value>narrative text</value>
+         <value>text</value>
       </learningResourceType>
       <interactivityLevel>
          <source>LOMv1.0</source>
@@ -225,20 +221,10 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
       </cost>
       <copyrightAndOtherRestrictions>
          <source>LOMv1.0</source>
-         <value>yes</value>
+         <value>no</value>
       </copyrightAndOtherRestrictions>
       <description>
-         <string language="en">Copyright (C) 2014, Douglas Lohmann, Guilherme Castro Diniz, Mariane affonso Medeiros, Willian Moreira da Silva.
-            This program is free software; you can redistribute it and/or
-            modify it under the terms of the GNU General Public License as
-            published by the Free Software Foundation (FSF); in version 2 of the
-            license.
-            This program is distributed in the hope that it can be useful,
-            but WITHOUT ANY IMPLIED WARRANTY OF ADEQUATION TO ANY
-            MARKET OR APPLICATION IN PARTICULAR. See the
-            GNU General Public License for more details.
-            &lt;http://www.gnu.org/licenses/&gt;
-         </string>
+         <string language="en">Aberta</string>
       </description>
    </rights>
 
@@ -261,4 +247,3 @@ Segue abaixo os metadados para descrição e caracterização do objeto de apren
       </keyword>
    </classification>
 </lom>
-```
